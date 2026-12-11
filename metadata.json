@@ -1,0 +1,6 @@
+{
+  "name": "L'Imposteur",
+  "description": "Jeu de société multijoueur de bluff et de déduction en temps réel avec interface Maître du Jeu sur iPad et joueurs sur smartphone via QR code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
